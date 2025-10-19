@@ -1,0 +1,116 @@
+body {
+  background: repeating-linear-gradient(105deg, #95f3ff 0 15vw, #afeed8 16vw 31vw, #a2f4a9 32vw 39vw);
+  /* background-image: repeating-linear-gradient(105deg, rgb(255, 224, 102) 0px, rgb(255, 224, 102) 15vw, rgb(255, 248, 225) 16vw, rgb(255, 248, 225) 31vw, rgb(255, 255, 255) 32vw, rgb(255, 255, 255) 39vw); */
+  display: flex;
+  flex-direction: row;   
+  flex-wrap: wrap;      
+  justify-content: center;
+  gap: 20px;            
+  padding: 20px;       
+  
+}
+
+.job-card {
+  background-color: white;
+  border-radius: 20px;
+  padding: 25px;
+  width: 320px;
+  height: 330px;
+  margin: 30px auto;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  font-family: 'Poppins', sans-serif;
+}
+
+.job-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo img {
+  width: 40px;
+  height: 40px;
+}
+
+.save-btn {
+  background: none;
+  border: none;
+  color: gray;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.job-body {
+  margin-top: 40px;
+  margin-bottom: 70px;
+}
+
+.job-body h3 {
+  font-weight: 600;
+}
+
+.job-body .time {
+  font-size: 12px;
+  color: gray;
+  margin-left: 5px;
+}
+
+.job-body h2 {
+  margin: 8px 0;
+  font-size: 20px;
+}
+
+.tags {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.tags span {
+  background-color: #f2f2f2;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.job-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #ddd;
+  margin-top: 10px;
+  padding-top:10px;
+}
+
+.price h3 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.price p {
+  font-size: 13px;
+  color: gray;
+  margin-top: 3px;
+}
+
+.apply-btn {
+  background-color: black;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.apply-btn:hover {
+  background-color: #333;
+}
+
+.card-container {
+  display: flex;
+  flex-direction: row;  /* horizontal layout */
+  flex-wrap: wrap;      /* wrap to next line if overflow */
+  justify-content: center; /* center cards horizontally */
+  gap: 20px;            /* space between cards */
+  padding: 20px;
+}
